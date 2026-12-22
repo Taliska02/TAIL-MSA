@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# experiments / runtime artifacts
+pt/
+pt_tail/
+result/
+log/
+*.log
+
+# data & checkpoints (not hosted here)
+dataset/
+*.pkl
+*.pth
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
